@@ -7,6 +7,99 @@
 <language>fa</language>
 <lastBuildDate>Wed, 18 Nov 2026 04:30:00 GMT</lastBuildDate>
 <item>
+<title>UWB چیست و Channel Sounding چه می‌کند؟ گوشی چطور فاصله را می‌فهمد</title>
+<link>https://plavia.ir/blog/uwb-channel-sounding-how-phones-measure-distance/</link>
+<guid isPermaLink="false">uwb-channel-sounding-how-phones-measure-distance</guid>
+<pubDate>Wed, 18 Nov 2026 04:30:00 GMT</pubDate>
+<category domain="plavia">tech</category>
+<description>دو فناوری پشت ردیاب‌ها و کلیدهای دیجیتال، بدون فرمول: گوشی چطور فاصله را دقیق می‌سنجد و این دقت کجای کسب‌وکار کوچک به کار می‌آید.</description>
+<content:encoded><![CDATA[<p>روی جعبهٔ ردیاب‌ها، قفل‌های هوشمند و حتی بعضی خودروها این روزها دو اسم زیاد دیده می‌شود: UWB و Channel Sounding. هر دو یک کار را انجام می‌دهند: به گوشی کمک می‌کنند بفهمد یک وسیلهٔ دیگر دقیقاً چند متر آن‌طرف‌تر است. اگر شما هم پرسیده‌اید UWB چیست و چه فرقی با بلوتوث معمولی دارد، این نوشته بدون فرمول و با مثال‌های روزمره جواب می‌دهد. بعد می‌گوییم این دقت کجای یک کسب‌وکار کوچک به کار می‌آید و پیش از خرید چه چیزی را باید نگاه کنید.</p>
+
+<h2>روش قدیمی: حدس زدن از روی بلندی صدا</h2>
+<p>تا چند سال پیش، گوشی فاصله را از روی <strong>قدرت سیگنال</strong> حدس می‌زد. در متن‌های فنی به این عدد RSSI می‌گویند. منطقش ساده است: هرچه سیگنال ضعیف‌تر برسد، وسیله احتمالاً دورتر است. مثل این است که از بلندی صدای کسی حدس بزنید چقدر از شما فاصله دارد.</p>
+<p>مشکل اینجاست که صدا پشت دیوار هم ضعیف می‌شود، حتی اگر صاحبش یک قدم آن‌طرف‌تر باشد. سیگنال رادیویی هم همین‌طور است. دیوار، بدن آدم، قفسهٔ فلزی و بازتاب از سطح‌ها عدد را به هم می‌ریزند. برای همین روش قدیمی فقط جواب‌های کلی می‌داد، چیزی مثل «نزدیک است»، «در دسترس است» یا «دور است».</p>
+
+<h2>UWB چیست؟ رادیویی که زمان رفت‌وبرگشت را می‌شمارد</h2>
+<p>UWB کوتاه‌شدهٔ Ultra-Wideband است، یعنی «فراپهن‌باند». این فناوری به جای حدس زدن از بلندی سیگنال، <strong>زمان</strong> را اندازه می‌گیرد. گوشی یک پالس رادیویی بسیار کوتاه می‌فرستد، وسیلهٔ مقابل جواب می‌دهد و گوشی حساب می‌کند رفت‌وبرگشت چقدر طول کشید. به این روش «زمان پرواز» می‌گویند.</p>
+<p>شبیه پژواک در کوه است: هرچه صدا دیرتر برگردد، دیواره دورتر است. فرقش این است که موج رادیویی تقریباً با سرعت نور حرکت می‌کند و یک متر را در حدود سه میلیاردیم ثانیه طی می‌کند. برای شمردن چنین زمان‌های کوتاهی، پالس باید خیلی تیز و کوتاه باشد. پالس کوتاه هم به یک باند فرکانسی پهن نیاز دارد. هر کانال UWB حدود ۵۰۰ مگاهرتز پهنا دارد و این فناوری در محدودهٔ ۳٫۱ تا ۱۰٫۶ گیگاهرتز کار می‌کند. نام «فراپهن‌باند» از همین‌جا می‌آید.</p>
+<h3>فاصله و جهت با هم</h3>
+<p>نتیجه، اندازه‌گیری فاصله در حد چند سانتی‌متر است. اگر دستگاه چند آنتن داشته باشد، از اختلاف کوچک رسیدن سیگنال به آنتن‌ها <strong>جهت</strong> را هم می‌فهمد. پیکانی که روی صفحهٔ گوشی به سمت ردیاب گم‌شده می‌چرخد، حاصل همین کار است. ردیاب‌های اشیا، کلیدهای دیجیتال خودرو و ردیابی تجهیزات در انبار از کاربردهای رایج UWB هستند.</p>
+<p>اما UWB تراشهٔ رادیویی جداگانه لازم دارد. منابع فنی آن را از بلوتوث گران‌تر و طراحی‌اش را پیچیده‌تر می‌دانند. برای همین هنوز همهٔ گوشی‌ها و وسایل آن را ندارند.</p>
+
+<h2>Channel Sounding: بلوتوث هم فاصله‌سنج شد</h2>
+<p>گروهی که استاندارد بلوتوث را می‌نویسد، در شهریور ۱۴۰۳ (سپتامبر ۲۰۲۴) نسخهٔ ۶ آن را منتشر کرد. مهم‌ترین قابلیت تازهٔ این نسخه Channel Sounding است، به معنای «سنجش کانال». هدفش این است که همان رادیوی بلوتوث کم‌مصرف، که در ۲٫۴ گیگاهرتز کار می‌کند، فاصله را دقیق اندازه بگیرد. این کار را با دو روش انجام می‌دهد.</p>
+<h3>روش اول: مقایسهٔ فاز در چند فرکانس</h3>
+<p>یک دستگاه موجی می‌فرستد و دستگاه دیگر آن را برمی‌گرداند. موج رادیویی مثل چرخی است که در مسیر می‌چرخد. دستگاه اول نگاه می‌کند موج برگشتی در چه نقطه‌ای از چرخشش رسیده است. به این نقطه «فاز» می‌گویند. این کار در چند فرکانس مختلف تکرار می‌شود و از مقایسهٔ فازها فاصله به دست می‌آید. فاصله هرچه بیشتر باشد، اختلاف فازها در فرکانس‌های مختلف هم بیشتر می‌شود.</p>
+<h3>روش دوم: زمان رفت‌وبرگشت</h3>
+<p>روش دوم شبیه همان کاری است که UWB یا رادار می‌کند. یک بسته فرستاده می‌شود، طرف مقابل پس از مکثی که از قبل توافق شده جواب می‌دهد و از زمان کل، فاصله حساب می‌شود. محاسبهٔ این روش ساده‌تر است و نتیجهٔ روش اول را هم وارسی می‌کند. ترکیب این دو، هم دقت بیشتری می‌دهد و هم به دستگاه اجازه می‌دهد نتیجه‌ها را با هم بسنجد.</p>
+<p>گروه بلوتوث وعدهٔ دقت در حد سانتی‌متر را داده است. این ادعای سازندهٔ استاندارد است و دقت واقعی به محیط، بازتاب‌ها و کیفیت تراشه بستگی دارد. یک نکتهٔ عملی هم مهم است: <strong>هر دو دستگاه</strong> باید از Channel Sounding پشتیبانی کنند تا این اندازه‌گیری انجام شود.</p>
+
+<h2>چرا اندازه‌گیری زمان جلوی دزدی رله‌ای را می‌گیرد؟</h2>
+<p>در سیستم‌های قدیمی ورود بدون کلید، خودرو فقط می‌پرسید «کلید در دسترس است؟». در «حملهٔ رله‌ای» دو نفر با دو دستگاه رادیویی، سیگنال کلید را از داخل خانه تا کنار خودرو می‌رسانند. خودرو فکر می‌کند کلید کنارش است و در را باز می‌کند.</p>
+<p>وقتی سیستم زمان رفت‌وبرگشت را می‌سنجد، این ترفند سخت می‌شود. سیگنالی که مسیر طولانی‌تری را طی کرده، دیرتر می‌رسد و این تأخیر دروغ دور بودن را لو می‌دهد. خودروسازها به همین دلیل سراغ UWB رفته‌اند. در Channel Sounding هم الگوهای تصادفی در سیگنال و مقایسهٔ نتیجهٔ دو روش با هم، برای سخت کردن دست‌کاری فاصله طراحی شده‌اند. با این حال هیچ فناوری‌ای ضامن مطلق نیست و قفل و کلید دیجیتال هم باید به‌روزرسانی شوند.</p>
+
+<h2>مقایسهٔ سه روش در یک نگاه</h2>
+<table>
+<thead><tr><th>روش</th><th>چه چیزی را می‌سنجد</th><th>دقت</th><th>سخت‌افزار</th></tr></thead>
+<tbody>
+<tr><td>قدرت سیگنال بلوتوث</td><td>ضعیف یا قوی بودن سیگنال</td><td>کلی؛ «نزدیک» یا «دور»</td><td>تقریباً همهٔ وسایل بلوتوثی</td></tr>
+<tr><td>UWB</td><td>زمان رفت‌وبرگشت پالس کوتاه</td><td>چند سانتی‌متر، همراه با جهت</td><td>تراشهٔ جداگانه و گران‌تر</td></tr>
+<tr><td>Channel Sounding</td><td>فاز در چند فرکانس و زمان رفت‌وبرگشت</td><td>به ادعای گروه بلوتوث در حد سانتی‌متر</td><td>تراشهٔ بلوتوث تازه در هر دو طرف</td></tr>
+</tbody>
+</table>
+
+<h2>کجای یک کسب‌وکار کوچک به کار می‌آید؟</h2>
+<ul>
+<li><strong>پیدا کردن ابزار و وسایل:</strong> ردیاب‌های تازه سراغ هر دو فناوری رفته‌اند. ردیاب سامسونگ که در <a href="/blog/galaxy-smarttag3-trackers-for-business/">نوشتهٔ قبلی دربارهٔ SmartTag3 و کاربردش در کسب‌وکار</a> بررسی کردیم، هم UWB دارد و هم Channel Sounding. فایدهٔ عملی‌اش این است که در کارگاه شلوغ، گوشی به جای «همین اطراف است» می‌گوید «سه متر جلوتر، سمت چپ».</li>
+<li><strong>کلید دیجیتال خودرو و قفل در:</strong> اگر خودروی کاری یا قفل هوشمند مغازه کلید دیجیتال دارد، اندازه‌گیری فاصله کمک می‌کند در فقط وقتی باز شود که گوشی واقعاً کنار آن باشد.</li>
+<li><strong>ردیابی تجهیزات در انبار:</strong> با چند گیرندهٔ ثابت می‌شود جای پالت، چرخ‌دستی یا دستگاه‌های گران را دقیق‌تر از قبل دید. منابع فنی این را از کاربردهای اصلی هر دو فناوری می‌دانند.</li>
+<li><strong>رفتار بر اساس حضور:</strong> وسیله‌ای که می‌فهمد شما در چه فاصله‌ای هستید، می‌تواند مثلاً فقط وقتی کاربر نزدیک است فعال شود.</li>
+</ul>
+<p>یک خط قرمز هم مثل همیشه سر جایش است: این فناوری‌ها برای پیدا کردن وسایل‌اند، نه زیر نظر گرفتن همکاران بدون اطلاع و رضایت آن‌ها.</p>
+
+<h2>چک‌لیست پیش از خرید</h2>
+<ol>
+<li>در برگهٔ مشخصات وسیله دنبال عبارت دقیق UWB یا Channel Sounding بگردید. عبارت «بلوتوث ۶» به‌تنهایی کافی نیست.</li>
+<li>مشخصات گوشی‌های خودتان و همکاران را هم نگاه کنید. اندازه‌گیری دقیق فقط وقتی کار می‌کند که هر دو طرف از همان فناوری پشتیبانی کنند.</li>
+<li>عددهای دقت و برد را ادعای سازنده بدانید و پیش از خرید عمده، یکی دو دستگاه را در محیط واقعی خودتان امتحان کنید.</li>
+<li>دربارهٔ عرضهٔ رسمی و گارانتی هر وسیله در ایران، از فروشنده بپرسید؛ ما در منابع بررسی‌شده اطلاعاتی در این باره ندیدیم.</li>
+<li>اگر قفل یا کلید دیجیتال می‌خرید، بپرسید به‌روزرسانی امنیتی تا چه زمانی ارائه می‌شود.</li>
+</ol>
+<p>خلاصه اینکه اگر فقط می‌خواهید بدانید وسیله‌ای «همین اطراف» هست یا نه، بلوتوث معمولی کافی است. اگر دقت در حد چند قدم یا امنیت در باز کردن در برایتان مهم است، دنبال UWB یا Channel Sounding در هر دو طرف باشید.</p>
+
+<h2>منابع</h2>
+<ul>
+<li><a href="https://www.androidauthority.com/what-is-uwb-1151744/">Android Authority — What is UWB, and why is it in my phone?</a></li>
+<li><a href="https://vicone.com/blog/from-key-fob-to-uwb-explaining-and-securing-ultra-wideband-in-vehicles/">VicOne — From Key Fob to UWB: Explaining and Securing Ultra-Wideband in Vehicles</a></li>
+<li><a href="https://www.firaconsortium.org/resource-hub/blog/why-automakers-are-embracing-uwb">FiRa Consortium — Why automakers are embracing UWB</a></li>
+<li><a href="https://www.ezurio.com/resources/blog/bluetooth-6-what-s-new-in-the-latest-bluetooth-release">Ezurio — Bluetooth 6: What's new in the latest Bluetooth release</a></li>
+<li><a href="https://www.androidauthority.com/bluetooth-6-0-launch-3478569/">Android Authority — Bluetooth 6.0 launch</a></li>
+<li><a href="https://www.allaboutcircuits.com/news/bluetooth-can-now-measure-distance-hardware-support-en-route/">All About Circuits — Bluetooth can now measure distance</a></li>
+<li><a href="https://www.allaboutcircuits.com/industry-articles/bluetooth-channel-sounding-unlocks-new-distance-ranging-applications/">All About Circuits — Bluetooth Channel Sounding unlocks new distance-ranging applications</a></li>
+<li><a href="https://www.rutronik.com/article/precise-ranging-with-bluetooth-channel-sounding-expands-ble">Rutronik — Precise ranging with Bluetooth: Channel Sounding expands BLE</a></li>
+<li><a href="https://www.laptopmag.com/bluetooth-channel-sounding-location-tracking">Laptop Mag — Bluetooth channel sounding and location tracking</a></li>
+<li><a href="https://www.thestar.com.my/tech/tech-news/2026/10/02/samsung-unveils-smaller-galaxy-smarttag-3-with-iphone-support">The Star / dpa — Samsung unveils smaller Galaxy SmartTag 3 with iPhone support</a></li>
+<li><a href="https://www.sammobile.com/news/galaxy-buds-on-smarttag-3-launched-usa-price/">SamMobile — Galaxy Buds On and Galaxy SmartTag 3 go on sale in the US</a></li>
+</ul>
+]]></content:encoded>
+<enclosure url="https://raw.githubusercontent.com/rohnikan-tech/plavia-blog-feed/main/posts/2026/11/uwb-channel-sounding-how-phones-measure-distance/cover.png" length="29531" type="image/png"/>
+<plavia:slug>uwb-channel-sounding-how-phones-measure-distance</plavia:slug>
+<plavia:lang>fa</plavia:lang>
+<plavia:stream>editorial</plavia:stream>
+<plavia:category_fa>فناوری و گجت</plavia:category_fa>
+<plavia:category_en>Technology</plavia:category_en>
+<plavia:tags>فناوری,UWB,بلوتوث,ردیاب,کلید دیجیتال</plavia:tags>
+<plavia:seo_title>UWB چیست؟ Channel Sounding و اندازه‌گیری فاصله با گوشی</plavia:seo_title>
+<plavia:focus_queries>UWB چیست | Channel Sounding بلوتوث | اندازه‌گیری فاصله با گوشی</plavia:focus_queries>
+<plavia:meta_description>UWB و Channel Sounding بلوتوث ۶ به زبان ساده: گوشی چطور فاصله و جهت را می‌سنجد، چرا جلوی دزدی رله‌ای را می‌گیرد و چک‌لیست پیش از خرید.</plavia:meta_description>
+<plavia:published_at>2026-11-18T08:00:00+03:30</plavia:published_at>
+<plavia:reading_minutes>6</plavia:reading_minutes>
+<plavia:cover_path>posts/2026/11/uwb-channel-sounding-how-phones-measure-distance/cover.png</plavia:cover_path>
+<plavia:cover_sha256>0cce02425b5a1c68f9dab161f053a7550dd71aac676b596883e95942f78cbdbb</plavia:cover_sha256>
+<plavia:cover_alt>گوشی‌ای در سمت راست با پالس‌های رادیویی که به سوی ردیابی گرد در سمت چپ می‌روند و برمی‌گردند، همراه با خط‌کشی نقطه‌چین که فاصلهٔ میان آن دو را نشان می‌دهد.</plavia:cover_alt>
+<plavia:revision>1</plavia:revision>
+</item>
+<item>
 <title>آیپد مینی جدید با صفحهٔ OLED و مقاومت در برابر آب؛ برای مغازه و کارگاه به کار می‌آید؟</title>
 <link>https://plavia.ir/blog/ipad-mini-oled-for-small-business/</link>
 <guid isPermaLink="false">ipad-mini-oled-for-small-business</guid>
